@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RECLin-PT · Simulado da banca</title>
+  <meta name="description" content="Perguntas e respostas para preparação da defesa do TCC RECLin-PT.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topo">
+    <div class="container">
+      <p class="sobretitulo">TCC · Sistemas de Informação · IFES Cachoeiro</p>
+      <h1>RECLin-PT <span>· Simulado da banca</span></h1>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Tela inicial -->
+    <section id="tela-inicio" class="cartao">
+      <h2>Escolha os temas</h2>
+      <p class="sutil">Perguntas no estilo da banca sobre o RECLin-PT. Escolha uma resposta e veja na hora se acertou, com a explicação.</p>
+      <div id="filtros" class="filtros"></div>
+      <label class="opcao-linha">
+        <input type="checkbox" id="embaralhar" checked> Embaralhar a ordem das perguntas
+      </label>
+      <div class="acoes">
+        <button id="btn-iniciar" class="btn primario">Começar</button>
+        <span id="total-selecionado" class="sutil"></span>
+      </div>
+    </section>
+
+    <!-- Tela da pergunta -->
+    <section id="tela-pergunta" class="cartao oculto">
+      <div class="barra-info">
+        <span id="tag-categoria" class="tag"></span>
+        <span id="contador" class="sutil"></span>
+      </div>
+      <div class="progresso"><div id="progresso-barra"></div></div>
+      <h2 id="enunciado" class="enunciado"></h2>
+      <div id="opcoes" class="opcoes"></div>
+      <div id="feedback" class="feedback oculto">
+        <p id="feedback-titulo" class="feedback-titulo"></p>
+        <p id="feedback-texto"></p>
+      </div>
+      <div class="acoes entre">
+        <button id="btn-sair" class="btn">Encerrar</button>
+        <span id="placar" class="sutil"></span>
+        <button id="btn-proxima" class="btn primario" disabled>Próxima</button>
+      </div>
+      <p class="dica">Atalhos: teclas 1–4 para responder, Enter para avançar.</p>
+    </section>
+
+    <!-- Tela de resultado -->
+    <section id="tela-resultado" class="cartao oculto">
+      <h2>Resultado</h2>
+      <p id="resultado-nota" class="nota"></p>
+      <div id="resultado-categorias" class="tabela-cat"></div>
+      <div class="acoes">
+        <button id="btn-refazer-erros" class="btn primario">Refazer as que errei</button>
+        <button id="btn-recomecar" class="btn">Voltar ao início</button>
+      </div>
+      <div id="lista-erros"></div>
+    </section>
+  </main>
+
+  <footer class="rodape container">
+    <p>Conteúdo baseado no texto do TCC. Valores do DEV e do TEST conforme as tabelas finais.</p>
+  </footer>
+
+  <script src="perguntas.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
