@@ -61,3 +61,4 @@ Em `perguntas.js`, cada pergunta segue o formato:
 
 A primeira opção é sempre a correta; o site embaralha a ordem na tela.
 Texto entre crases (`` `negation_of` ``) aparece formatado como código.
+
